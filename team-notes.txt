@@ -1,3 +1,7 @@
 Campus Events team notes (ACTS)
 Owner: Initial shared notes file created for campus events.
 EOF
+
+Collaborator: Add date, time, and venue to each event card.
+
+Collaborator: Add date, time, and venue to each event card.
