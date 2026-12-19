@@ -1,0 +1,3 @@
+Campus Events team notes (ACTS)
+Owner: Initial shared notes file created for campus events.
+EOF
